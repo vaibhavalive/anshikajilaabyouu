@@ -1,0 +1,43 @@
+/* Shared site styles inspired by provided hero image */
+:root{
+  --bg1: #ffdfe3;
+  --bg2: #ffe6ea;
+  --accent: #ff4d6d;
+  --muted: #6b6b7a;
+}
+*{box-sizing:border-box}
+body{font-family: 'Segoe UI', Roboto, Arial, sans-serif;margin:0;background:linear-gradient(120deg,var(--bg1),var(--bg2));color:#262233}
+.topbar{position:fixed;top:0;left:0;right:0;padding:18px 36px;display:flex;align-items:center;justify-content:center}
+.nav{width:100%;max-width:1100px;display:flex;align-items:center;justify-content:space-between}
+.nav-left{list-style:none;display:flex;gap:28px;padding:0;margin:0}
+.nav-left a{color:var(--muted);text-decoration:none;font-weight:600;letter-spacing:1px}
+.nav-left a.active{color:var(--accent)}
+.logo{font-weight:800;color:#222}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:120px 36px 80px;max-width:1100px;margin:0 auto}
+.hero-left{flex:1;min-width:260px}
+.hero-right{flex:1;display:flex;align-items:center;justify-content:center}
+.hero h1{font-size:56px;line-height:1.02;margin:0;color:#2f2a3a}
+.hero h1 span{font-family: 'Brush Script MT', cursive;font-size:76px;color:#111}
+.lead{color:#6b6b7a;max-width:420px;margin-top:16px}
+.btn{display:inline-block;margin-top:22px;padding:12px 22px;background:var(--accent);color:#fff;border-radius:28px;text-decoration:none;font-weight:700}
+.socials{margin-top:18px;display:flex;gap:8px}
+.social{width:34px;height:34px;background:#fff;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+.hero-illu{width:100%;max-width:420px;height:auto;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,0.08)}
+
+/* Flying hearts styles (applies to all pages) */
+.flying-heart{position:fixed;pointer-events:none;z-index:9999;bottom:-10vh;will-change:transform,opacity;animation-name:heartFloat;animation-timing-function:linear;animation-fill-mode:forwards;display:inline-flex;align-items:center;justify-content:center;text-shadow:0 2px 6px rgba(0,0,0,0.15)}
+@keyframes heartFloat{0%{transform:translateY(0) scale(1) rotate(0deg);opacity:1}100%{transform:translateY(-120vh) translateX(60px) scale(0.6) rotate(25deg);opacity:0}}
+
+/* Responsive */
+@media(max-width:900px){.hero{flex-direction:column;padding-top:140px}.hero h1{font-size:40px}.hero h1 span{font-size:52px}.nav-left{gap:16px}}
+
+/* Simple page content */
+.page{max-width:900px;margin:36px auto;padding:24px;background:rgba(255,255,255,0.85);border-radius:12px}
+
+/* utility classes from original site */
+.hidden{display:none}
+.container{margin-top:28px}
+.essay{text-align:left;margin:20px auto;max-width:800px;background:#fff;padding:20px;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,0.08)}
+.popup{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--accent);color:#fff;padding:28px;border-radius:10px;font-size:26px;display:none}
+button{margin:10px;padding:12px 18px;font-size:16px;border:none;border-radius:8px;cursor:pointer;background:var(--accent);color:#fff}
+button:hover{opacity:0.9}
